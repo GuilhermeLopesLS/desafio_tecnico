@@ -1,0 +1,15 @@
+
+/* carrega a fonte Poppins do Google Fonts (@import precisa ficar no topo) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: #f4f8ec; /* verde bem clarinho */
+  color: #1f2937;
+}
+
+/* faz botões e inputs usarem a mesma fonte */
+button, input {
+  font-family: inherit;
+}

@@ -1,0 +1,134 @@
+/* Variáveis de CSS: definimos as cores UMA vez e usamos com var(--nome).
+   Se quiser mudar a cor da marca, é só alterar aqui. */
+:root {
+  --verde: #8dc63f;
+  --verde-escuro: #5f9a1d;
+  --verde-claro: #eef6e0;
+  --amarelo: #ffb800;
+  --texto: #1f2937;
+  --borda: #e5e7eb;
+}
+
+.app {
+  max-width: 560px;
+  margin: 40px auto;
+  padding: 28px;
+  background: #fff;
+  border-radius: 16px;
+  border-top: 8px solid var(--verde); /* faixa verde no topo do cartão */
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  border-bottom: 4px solid var(--verde);
+}
+
+.formulario {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input[type='text'],
+.campo-edicao {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid var(--borda);
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* quando o campo está selecionado, a borda fica verde */
+input[type='text']:focus,
+.campo-edicao:focus {
+  border-color: var(--verde);
+}
+
+/* botão */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--verde);
+  color: var(--texto);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.1s, filter 0.2s;
+}
+
+button:hover {
+  filter: brightness(0.93);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Variações de botão */
+button.verde { background: var(--verde); }
+button.amarelo { background: var(--amarelo); }
+button.cinza { background: #e5e7eb; color: #4b5563; }
+button.vermelho { background: #fee2e2; color: #b91c1c; }
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--borda);
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+/* Linha verde claro quando o mouse passa por cima */
+.tarefa:hover {
+  background: var(--verde-claro);
+}
+
+/* Checkbox */
+.tarefa input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--verde-escuro);
+  cursor: pointer;
+}
+
+.tarefa .titulo {
+  flex: 1;
+  word-break: break-word; /* evita texto longo estragar o layout */
+}
+
+.tarefa.concluida .titulo {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.vazio {
+  text-align: center;
+  color: #9ca3af;
+  padding: 16px 0;
+}
+
+/* Celular: cartão ocupa mais da tela */
+@media (max-width: 600px) {
+  .app {
+    margin: 16px;
+    padding: 20px;
+  }
+}
