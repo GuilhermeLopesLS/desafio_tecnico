@@ -16,7 +16,7 @@ Galeria de imagens feita em React, como parte do desafio técnico de Estágio em
 
 ### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) 18 ou superior
+- [Node.js](https://nodejs.org/) 20.19 ou superior
 - Conexão com a internet (as imagens vêm de uma API pública e a fonte vem do Google Fonts)
 
 ### Passo a passo
@@ -26,7 +26,7 @@ Galeria de imagens feita em React, como parte do desafio técnico de Estágio em
 git clone https://github.com/GuilhermeLopesLS/desafio_tecnico.git
 
 # 2. Entre na pasta do projeto
-cd desafio_tecnico/galeria
+cd desafio_tecnico/galeria_imagens
 
 # 3. Instale as dependências
 npm install

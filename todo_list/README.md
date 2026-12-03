@@ -14,7 +14,7 @@ Aplicação simples de lista de tarefas feita em React, como parte do desafio t�
 
 ### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) instalado (versão 18 ou superior)
+- [Node.js](https://nodejs.org/) instalado (versão 20.19 ou superior)
 
 ### Passo a passo
 
