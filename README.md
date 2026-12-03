@@ -1,6 +1,6 @@
 # Desafio Técnico: Estágio Front-end (React) | Cotefácil
 
-Repositório com as soluções do desafio técnico para a vaga de Estágio em Desenvolvimento Front-end (React) da Cotefácil.
+Repositório com as soluções do desafio técnico para a vaga de Desenvolvimento Front-end (React) da Cotefácil.
 
 ## Projetos
 

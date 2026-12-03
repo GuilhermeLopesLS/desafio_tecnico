@@ -1,6 +1,6 @@
 # Galeria de Imagens
 
-Galeria de imagens feita em React, como parte do desafio técnico de Estágio em Desenvolvimento Front-end (React) da Cotefácil.
+Galeria de imagens feita em React, como parte do desafio técnico de Desenvolvimento Front-end (React) da Cotefácil.
 
 ## Funcionalidades
 
